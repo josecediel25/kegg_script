@@ -1,7 +1,5 @@
 #! bin/env/ python
 
-#! bin/env/ python
-
 from collections import defaultdict
 import csv
 import pandas as pd
